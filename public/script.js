@@ -1,7 +1,7 @@
-let ws = new WebSocket('ws://192.168.0.163:3000');
-// let protocol = window.location.protocol === 'https:' ? 'wss' : 'ws';
-// let host = window.location.host;
-// let ws = new WebSocket(`${protocol}://${host}`);
+//let ws = new WebSocket('ws://192.168.0.163:3000');
+let protocol = window.location.protocol === 'https:' ? 'wss' : 'ws';
+let host = window.location.host;
+let ws = new WebSocket(`${protocol}://${host}`);
 let playerId = localStorage.getItem('playerId') || Math.random().toString(36).substring(2, 15);
 localStorage.setItem('playerId', playerId);
 let playerName = null;
